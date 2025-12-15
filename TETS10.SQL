@@ -1,0 +1,6 @@
+-- IS NULL OPERATOR
+-- NOT NULL OPERATOR
+SELECT * FROM orders;
+SELECT * FROM orders
+
+WHERE comments IS NOT NULL;
